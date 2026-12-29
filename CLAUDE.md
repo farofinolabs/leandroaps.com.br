@@ -56,6 +56,12 @@ Four route modules — `app/routes/home.tsx` (`/`), `profile.tsx` (`/profile`), 
 - `add-section` — adding a new section (types → DB table + loader + both locales → page component → test)
 - `verify` — typecheck, lint, test:run, build before committing
 
+## Pull requests
+
+- Open every pull request with `farofino-pr` (see `farofinolabs/pr-bot`), never with `gh pr create`. It opens the pull request as the `farofino-bot` GitHub App, because the owner cannot approve one opened by their own account.
+- Push the branch first, then run `farofino-pr --title "…" --body "…"`. It opens a draft; `--ready` opens it ready for review.
+- If the command is missing, install it as the README of `farofinolabs/pr-bot` says. Never fall back to a personal account.
+
 ## Notes
 
 - `README.md` is outdated: it describes an `app/welcome/` directory, `data.ts`, and a `/resume` route that no longer exist. Trust the code.
